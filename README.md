@@ -1,9 +1,9 @@
 🌸 Flower Shop Website
 
 A simple and elegant responsive landing page for a flower shop, built using HTML, CSS, and Font Awesome.
-The website includes sections such as Home, About, Products, Reviews, and Contact Form, making it suitable for small businesses or portfolio showcases.
+The website includes sections such as Home, About, Products, Reviews, and Contact Form.
 
-Features:
+✨Features:
 - ✅ Fully responsive navigation bar with mobile toggle  
 - ✅ Hero section with call-to-action button  
 - ✅ About section with animated image  
