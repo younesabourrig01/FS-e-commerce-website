@@ -1,14 +1,26 @@
-🌸 Flower Shop Website
+🌸 Flower Shop – E-Commerce Landing Page
 
-A simple and elegant responsive landing page for a flower shop, built using HTML, CSS, and Font Awesome.
-The website includes sections such as Home, About, Products, Reviews, and Contact Form.
+A simple and elegant responsive flower shop website built using HTML and CSS, featuring product listings, customer reviews, and a contact form. Ideal for showcasing frontend skills or using as a business template.
 
-✨Features:
-- ✅ Fully responsive navigation bar with mobile toggle  
-- ✅ Hero section with call-to-action button  
-- ✅ About section with animated image  
-- ✅ Services icons (Free Shipping, Secure Payment, etc.)  
-- ✅ Product grid with discounts & hover actions  
-- ✅ Customer reviews with star ratings  
-- ✅ Functional contact form layout  
-- ✅ Footer with quick links and contact info
+🔗 Live Demo
+
+👉 Visit the website here:
+https://younesabourrig01.github.io/FS-e-commerce-website/
+
+🚀 Features
+
+✅ Responsive navigation bar with mobile toggle
+
+✅ Hero section with call-to-action
+
+✅ About section with animated media
+
+✅ Services icons (Shipping, Secure Payment, Offers...)
+
+✅ Product grid with discounts & hover effects
+
+✅ Customer reviews with star ratings
+
+✅ Contact form layout
+
+✅ Footer with links & contact info
