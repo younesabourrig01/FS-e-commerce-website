@@ -3,7 +3,7 @@ A simple and elegant responsive flower shop website built using HTML and CSS, fe
 
 🔗 Live Demo:
 👉 Visit the website here:
-https://younesabourrig01.github.io/FS-e-commerce-website/
+-https://younesabourrig01.github.io/FS-e-commerce-website/
 
 🚀 Features:
 - ✅ Fully responsive navigation bar with mobile toggle  
