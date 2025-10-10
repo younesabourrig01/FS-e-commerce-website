@@ -6,11 +6,11 @@ A simple and elegant responsive flower shop website built using HTML and CSS, fe
 https://younesabourrig01.github.io/FS-e-commerce-website/
 
 🚀 Features:
-✅ Responsive navigation bar with mobile toggle
-✅ Hero section with call-to-action
-✅ About section with animated media
-✅ Services icons (Shipping, Secure Payment, Offers...)
-✅ Product grid with discounts & hover effects
-✅ Customer reviews with star ratings
-✅ Contact form layout
-✅ Footer with links & contact info
+- ✅ Fully responsive navigation bar with mobile toggle  
+- ✅ Hero section with call-to-action button  
+- ✅ About section with animated image  
+- ✅ Services icons (Free Shipping, Secure Payment, etc.)  
+- ✅ Product grid with discounts & hover actions  
+- ✅ Customer reviews with star ratings  
+- ✅ Functional contact form layout  
+- ✅ Footer with quick links and contact info
