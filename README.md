@@ -1,11 +1,11 @@
-🌸 Flower Shop – E-Commerce Landing Page,
+# Flower Shop – E-Commerce Landing Page,
 A simple and elegant responsive flower shop website built using HTML and CSS, featuring product listings, customer reviews, and a contact form.
 
-🔗 Live Demo:
-👉 Visit the website here:
+Live Demo:
+Visit the website here:
 https://younesabourrig01.github.io/FS-e-commerce-website/
 
-🚀 Features:
+Features:
 - ✅ Fully responsive navigation bar with mobile toggle  
 - ✅ Hero section with call-to-action button  
 - ✅ About section with animated image  
